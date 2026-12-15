@@ -75,3 +75,4 @@ Linked documents resolve by stored path. Rename or move a folder and Publisher o
 Serif Affinity Suite V2, Affinity Designer, Affinity Photo, and Affinity Publisher are products of Serif (Europe) Ltd. Windows is a trademark of Microsoft Corporation. License terms, activation limits, and app availability are set by Serif.
 
 <!-- m:9c5bf0e002 -->
+
